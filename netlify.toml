@@ -1,0 +1,8 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+# The Deploy to Netlify button asks for these.
+[template.environment]
+  CHATCOPS_API_KEY = "API key for Claude. For OpenAI or Gemini, also set CHATCOPS_PROVIDER later."
+  CHATCOPS_SESSION_SECRET = "At least 32 random bytes. Run: openssl rand -base64 32"

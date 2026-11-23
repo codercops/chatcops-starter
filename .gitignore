@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+.netlify/
+.DS_Store
+
+# Local secrets. .env.example is the template.
+.env
+.env.*
+!.env.example
